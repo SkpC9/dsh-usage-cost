@@ -1,6 +1,6 @@
 # 对话用量与费用（dsh-usage-cost）
 
-> 非官方社区插件，与 DeepSeek 官方无关。AI 辅助开发。npm 包名 `@skpc9/dsh-usage-cost`。
+> 非官方社区插件，与 DeepSeek 官方无关。AI 辅助开发。
 
 给 DeepSeek Harness（DSH）提供独立的 **累计费用** 与 **本轮费用** 入口。DSH 原生的 Token 用量按钮与弹层保持原样；费用按每次模型请求**实际发生的时间**套用 DeepSeek 的峰时 / 空闲价。只读、离线：不发网络请求、不写文件、不修改模型上下文。
 
@@ -11,12 +11,15 @@
 打开 **插件 → 添加插件**，输入以下任一项后点“安装”：
 
 - **GitHub 仓库地址**：`https://github.com/SkpC9/dsh-usage-cost`；
-- **本地目录路径**：clone 或下载本仓库后选择该文件夹；
-- **插件 npm 包名**：`@skpc9/dsh-usage-cost`（npm 发布待补，上架后此方式即可用）。
+- **本地目录路径**：clone 或下载本仓库后选择该文件夹。
 
 安装后在 **插件** 页确认 `dsh-usage-cost` 已启用。
 
 卸载或禁用插件后，DSH 内置控件不受影响，不遗留设置文件或计时器。
+
+## 更新
+
+本插件不会自动更新。发布新版本后（见 [Releases](https://github.com/SkpC9/dsh-usage-cost/releases)），升级方式：在 **插件** 页移除 `dsh-usage-cost`，再通过 **添加插件** 用 GitHub 仓库地址重新安装（本地目录安装的用户请先更新该目录）。DSH 插件页对这类安装没有内置“更新”按钮；移除后重加即是升级。
 
 ## 使用
 
