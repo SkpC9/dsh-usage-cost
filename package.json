@@ -45,7 +45,8 @@
     "icon.svg",
     "assets/*.png",
     "README.md",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "test"
   ],
   "dsh": {
     "bundle": {
