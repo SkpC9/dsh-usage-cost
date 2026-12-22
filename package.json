@@ -1,0 +1,63 @@
+{
+  "name": "@skpc9/dsh-usage-cost",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Per-turn and cumulative token usage cost in DSH, priced by each request's actual Beijing-time peak/off-peak period, with configurable amount precision.",
+  "author": "SkpC9",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SkpC9/dsh-usage-cost.git"
+  },
+  "homepage": "https://github.com/SkpC9/dsh-usage-cost#readme",
+  "bugs": {
+    "url": "https://github.com/SkpC9/dsh-usage-cost/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "usage",
+    "cost",
+    "pricing"
+  ],
+  "license": "MIT",
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "^3.20.1"
+  },
+  "scripts": {
+    "test": "node --test test/usage-core.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "usage-core.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-chat",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  }
+}

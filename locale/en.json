@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Conversation usage & cost",
+    "description": "Adds a separate cumulative-cost pill beside DSH's native Token usage control and a per-turn cost pill right of the turn 用量 trigger, using the same style; amount precision is configurable (default: cents). Prices each model request by its actual Beijing-time peak/off-peak period, with DeepSeek Flash/Pro and custom model rates."
+  }
+}
